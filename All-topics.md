@@ -29,7 +29,7 @@ Every topic in the wiki on one page.
 
 - [Handwriting to text](OCR#handwriting-to-text)
 - [Handwriting to math](OCR#handwriting-to-math)
-  - [Train it to your handwriting](OCR#train-it-to-your-handwriting)
+  - [Teach Sponka your handwriting](OCR#teach-sponka-your-handwriting)
   - [Custom LLM API](OCR#custom-llm-api)
 
 ## [New notes](New-notes)

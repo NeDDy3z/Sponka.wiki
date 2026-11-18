@@ -18,18 +18,20 @@ Turn a handwritten formula into editable LaTeX.
 
 To type or fix formulas, see [[Text and equations]].
 
-### Train it to your handwriting
+### Teach Sponka your handwriting
+
+Training doesn't change the model. Sponka learns how you write and uses that to correct what the model reads.
 
 1. Tap **Train** next to the model.
-2. Write each formula on the pad the way you normally do and tap **Next**. Write at least the minimum shown, more is better.
-3. Tap **Finish**.
+2. Write the formula you see on the pad, the way you normally write, and tap **Next**.
+3. Repeat until you reach the number of formulas shown, then tap **Finish**. You can keep going, more formulas give better results.
 
 > [!TIP]
-> Train a model right after you download it. It makes Convert to math much more accurate for your handwriting.
+> Train right after you download a model. It makes Convert to math much more accurate for your handwriting.
 
 Every training adds up, and you can train again any time. Past trainings are listed there and can be deleted.
 
-When you fix a converted formula, the model learns from that too. When you download another model, Sponka offers to train it from the formulas you already wrote, so you don't have to write them again. Training syncs with [[Cloud Sync]] and is part of the settings backup.
+When you fix a converted formula, Sponka learns from that too. When you download another model, Sponka offers to reuse the formulas you already wrote, so you don't have to write them again. Training syncs with [[Cloud Sync]] and is part of the settings backup.
 
 ### Custom LLM API
 
