@@ -26,7 +26,7 @@ This wiki covers both Sponka's additions and the parts of xnotes that are not ob
 Or see every topic on one page: [[All topics]].
 
 > [!NOTE]
-> This wiki was written with the help of an LLM. English isn't my first language, and without it the pages would be much harder to read. Additions and requests are always welcome: if something is missing, unclear or wrong, [request a tutorial or a fix](https://github.com/NeDDy3z/Sponka/issues/new?labels=question&assignees=NeDDy3z&title=Wiki:%20).
+> This wiki was written with the help of an LLM. English isn't my first language, and without it the pages would be much harder to read. I review everything the LLM writes to make sure it matches how the app really works. Additions and requests are always welcome: if something is missing, unclear or wrong, [request a tutorial or a fix](https://github.com/NeDDy3z/Sponka/issues/new?labels=question&assignees=NeDDy3z&title=Wiki:%20).
 
 ## Need help?
 
