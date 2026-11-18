@@ -1,3 +1,5 @@
+Importing files, reading files and linking between notes.
+
 ## Supported formats
 
 | Format | Import as a note | Open in the reader |
@@ -14,7 +16,8 @@
 | EPUB (`.epub`) | yes | |
 | Images (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, `.bmp`, `.svg`) | yes | yes |
 
-PDFs open as notes directly, as in xnotes.
+> [!NOTE]
+> PDFs open as notes directly, as in xnotes.
 
 ## Create notes from files
 
@@ -31,9 +34,8 @@ Tap a file the reader supports (see [Supported formats](#supported-formats)) on 
 - Open a read-only file next to a note, or two read-only files next to each other, with **Open side by side**.
 - Use Find in the reader to search its text.
 
-## Reader mode
-
-Tap **Reader** in the toolbar to lock a note for reading. Only navigation, search and zoom stay in the bar, so you can't change anything by accident. Tap **Exit reader** to edit again.
+> [!NOTE]
+> The reader never changes the file. To lock a note for reading instead, see Reader mode in [[Navigation]].
 
 ## Document links
 

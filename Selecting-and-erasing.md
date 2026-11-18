@@ -3,7 +3,7 @@
 Open the select tool popup:
 
 - **Only fully enclosed items**: select only items that lie fully inside the band or lasso.
-- **Snap rotation to 90 degrees**: rotation clicks to 90 degree steps (in Preferences).
+- **Snap rotation to 90 degrees**: rotation clicks to 90 degree steps. This one is in [[Input]].
 
 Other selection helpers:
 
@@ -25,7 +25,8 @@ Select something, open **Size** and type the exact width and height in px or mm.
 2. Pick **Lasso** next to Stroke and Area.
 3. Draw a loop around what you want gone. It is erased when you lift the pen.
 
-**What to erase** in the same popup still decides which kinds of items the eraser takes.
+> [!NOTE]
+> **What to erase** in the same popup still decides which kinds of items the eraser takes.
 
 ## Eyedropper
 

@@ -1,15 +1,32 @@
-Sponka is a handwriting-first notebook for Android, built for pen and stylus. It is a fork of [xnotes](https://github.com/shardulvs/xnotes-android) with 50+ features added on top. This wiki explains how to use those additions, the full list is in [ADDITIONS.md](https://github.com/NeDDy3z/Sponka/blob/master/ADDITIONS.md). For everything that comes from xnotes itself, see the xnotes docs or submit a request to add the tutorial here.
+Sponka is a handwriting-first notebook for Android, built for pen and stylus. It is a fork of [xnotes](https://github.com/shardulvs/xnotes-android) with 50+ features added on top, the full list is in [ADDITIONS.md](https://github.com/NeDDy3z/Sponka/blob/master/ADDITIONS.md).
 
-## Tutorials
+This wiki covers both Sponka's additions and the parts of xnotes that are not obvious. The **Settings** pages follow the categories in Preferences, in the same order. The **In a note** pages cover what you find in the note's toolbar and menus.
 
-- [[Cloud sync]] - set up, read the sync log, handle conflicts
-- [[Handwriting to text and math]] - convert handwriting, train math recognition, type equations
-- [[Importing and reading files]] - import files, open read-only files, reader mode, document links
-- [[Shapes and tables]] - shape snapping, tables, function curves, smooth curve, captions
+## Settings
+
+- [[General]] - screen, language, permissions, porting old notes, updates
+- [[Appearance]] - theme, code highlighting, fonts
+- [[Input]] - touch, stylus, gestures, snapping
+- [[OCR]] - handwriting to text and math, training, custom LLM API
+- [[New notes]] - file names, page size, page colour
+- [[Home and explorer]] - layouts, sidebar, Home swipes, files
+- [[Export and import]] - PDF export, settings backup
+- [[Performance]] - cache, rendering
+- [[Toolbar]] - style, position, customising tools, shapes
+- [[Cloud Sync]] - set up, sync log, conflicts
+
+## In a note
+
+- [[Pen and shapes]] - shape snapping, tables, function curves, smooth curve, captions
 - [[Selecting and erasing]] - selection options, lasso eraser, eyedropper, precise resize
-- [[Customization]] - Preferences, Home swipes, zoom and pan menus, updates
+- [[Text and equations]] - text toolbar, typed text to equation, maths keyboard
+- [[Files and links]] - supported formats, importing, the reader, document links
+- [[Navigation]] - zoom and pan menus, reader mode
 
 Or see every topic on one page: [[All topics]].
+
+> [!TIP]
+> Something missing or unclear? [Request a tutorial](https://github.com/NeDDy3z/Sponka/issues/new?labels=question&assignees=NeDDy3z&title=Wiki:%20).
 
 ## Need help?
 

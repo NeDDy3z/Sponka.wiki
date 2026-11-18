@@ -20,7 +20,9 @@ Only the selected service is active. You can switch services later.
 - Tap **Sync now** in the sidebar, or pull down on Home.
 - Syncs run in the background. The note you just closed goes first.
 - The sidebar shows a progress bar and when the last sync finished. Inside a note, a thin strip shows that a sync is running.
-- Turn on **Keep screen on while syncing** if a large first sync keeps getting cut off when the screen turns off.
+
+> [!TIP]
+> If a large first sync keeps getting cut off when the screen turns off, turn on **Keep screen on while syncing**, and set battery use to unrestricted in [[General]].
 
 Downloads are written safely. A crash, a cut-off download or a folder without rename support can't damage or lose a note.
 
