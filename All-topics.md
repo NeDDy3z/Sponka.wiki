@@ -4,6 +4,7 @@ Every topic in the wiki on one page.
 
 ## [General](General)
 
+- [Find in Preferences](General#find-in-preferences)
 - [Screen](General#screen)
 - [Language](General#language)
 - [Permissions](General#permissions)
@@ -16,7 +17,6 @@ Every topic in the wiki on one page.
 - [Theme](Appearance#theme)
 - [Code highlighting](Appearance#code-highlighting)
 - [Fonts](Appearance#fonts)
-- [Find in Preferences](Appearance#find-in-preferences)
 
 ## [Input](Input)
 

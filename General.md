@@ -1,5 +1,9 @@
 Preferences > General: screen, language, permissions and updates.
 
+## Find in Preferences
+
+Use Find at the top of Preferences to search all settings. Checkbox options are found too.
+
 ## Screen
 
 - **Start in fullscreen**: hides the system bars when the app opens.

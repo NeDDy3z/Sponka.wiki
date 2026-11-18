@@ -18,7 +18,3 @@ Text colour follows the page background, so text stays readable on dark pages.
 ## Fonts
 
 Tap **Import font...** and pick a `.ttf` or `.otf`. It shows up in the text font pickers. Monospace fonts are marked as mono. Tap **Remove** to delete a font.
-
-## Find in Preferences
-
-Use Find at the top of Preferences to search all settings. Checkbox options are found too.
