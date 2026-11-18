@@ -12,7 +12,7 @@ Preferences > General: screen, language, permissions and updates.
 Pick the app language, or leave it on **System default** to follow your phone. Sponka is translated to Czech, Spanish and French.
 
 > [!NOTE]
-> Only English is fully supported. The other languages are translated with an LLM and get fixed over time.
+> Only English and Czech are fully supported. The other languages are translated with an LLM and get fixed over time.
 
 If you see a wrong translation, [report it](https://github.com/NeDDy3z/Sponka/issues/new?title=Incorrect%20Translation&labels=translation&assignees=NeDDy3z&body=Language:%0ALocation:%0AIncorrect:%0AFix:). Use **Request a language** to ask for a new one.
 
