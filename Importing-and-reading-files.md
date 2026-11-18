@@ -1,6 +1,24 @@
+## Supported formats
+
+| Format | Import as a note | Open in the reader |
+|---|:---:|:---:|
+| PDF (`.pdf`) | yes | |
+| Markdown (`.md`, `.markdown`) | yes | yes |
+| Word (`.docx`) | yes | yes |
+| PowerPoint (`.pptx`) | | yes |
+| Excel (`.xlsx`) | yes | yes |
+| CSV (`.csv`) | yes | yes |
+| Plain text (`.txt`) | yes | |
+| Rich text (`.rtf`) | yes | |
+| HTML (`.html`, `.htm`) | yes | |
+| EPUB (`.epub`) | yes | |
+| Images (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, `.bmp`, `.svg`) | yes | yes |
+
+PDFs open as notes directly, as in xnotes.
+
 ## Create notes from files
 
-On top of PDF and Markdown, Sponka imports images, txt, rtf, html, epub, docx, xlsx and csv. Use **Import file** on Home and pick the file. A new note is created from it.
+Use **Import file** on Home and pick the file. A new note is created from it.
 
 ## Import into an existing note
 
@@ -8,7 +26,7 @@ In a note, open the menu and tap **Import into this note...**. You can also add 
 
 ## Read-only reader
 
-Tap an md, docx, pptx, xlsx, csv or image file on Home to open it as it is, without converting it. Markdown renders LaTeX and HTML tags. From the reader you can still convert the file into a note.
+Tap a file the reader supports (see [Supported formats](#supported-formats)) on Home to open it as it is, without converting it. Markdown renders LaTeX and HTML tags. From the reader you can still convert the file into a note.
 
 - Open a read-only file next to a note, or two read-only files next to each other, with **Open side by side**.
 - Use Find in the reader to search its text.
