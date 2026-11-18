@@ -47,5 +47,7 @@ Instead of an on-device model, you can send the handwriting to an AI model you p
 3. Add the **API key** (most self-hosted models don't need one) and the **Model** name.
 4. Tap **Test**. It sends a sample formula and shows what came back.
 
+To convert without a network, pick a downloaded model under **When offline, use**. With no network, Convert to math uses that model instead of the API.
+
 > [!WARNING]
 > Your handwriting is sent to that server when you convert. The API key stays on the device. Use https for anything outside your home network.
