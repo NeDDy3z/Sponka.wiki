@@ -18,6 +18,7 @@ Every topic in the wiki on one page.
 
 ## [Importing and reading files](Importing-and-reading-files)
 
+- [Supported formats](Importing-and-reading-files#supported-formats)
 - [Create notes from files](Importing-and-reading-files#create-notes-from-files)
 - [Import into an existing note](Importing-and-reading-files#import-into-an-existing-note)
 - [Read-only reader](Importing-and-reading-files#read-only-reader)
