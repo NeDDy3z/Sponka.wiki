@@ -12,14 +12,17 @@ Turn a handwritten formula into editable LaTeX.
 
 1. Open Preferences > OCR and pick a math model. Each one shows its download size, the RAM it needs and how fast it is. Download it once, then it works offline.
 2. Select the formula and tap **Convert to math**.
+3. The conversion runs in the background, so you can keep writing. Suggestions show up under the formula, tap one to use it.
 
-> The following is new and still a work in progress. It comes with the next release.
+### Train it to your handwriting
 
-- **Background conversion**: the conversion runs in the background, and suggestions show up under the formula. Tap one to use it.
-- **Training**: teach the model your handwriting. Tap **Train** next to the model, write each formula on the pad the way you normally do and tap **Next**. Write at least the minimum shown, more is better. Every training adds up, and you can train again any time. Past trainings are listed there and can be deleted.
-- **Learning from fixes**: when you fix a converted formula, the model learns from it.
-- **New model**: when you download another model, Sponka offers to train it from the formulas you already wrote, so you don't have to write them again.
-- Training syncs with [[Cloud sync]] and is part of the settings backup.
+1. In Preferences > OCR, tap **Train** next to the model.
+2. Write each formula on the pad the way you normally do and tap **Next**. Write at least the minimum shown, more is better.
+3. Tap **Finish**.
+
+Every training adds up, and you can train again any time. Past trainings are listed there and can be deleted.
+
+When you fix a converted formula, the model learns from that too. When you download another model, Sponka offers to train it from the formulas you already wrote, so you don't have to write them again. Training syncs with [[Cloud sync]] and is part of the settings backup.
 
 ### Custom LLM API
 
