@@ -25,8 +25,8 @@ This wiki covers both Sponka's additions and the parts of xnotes that are not ob
 
 Or see every topic on one page: [[All topics]].
 
-> [!TIP]
-> Something missing or unclear? [Request a tutorial](https://github.com/NeDDy3z/Sponka/issues/new?labels=question&assignees=NeDDy3z&title=Wiki:%20).
+> [!NOTE]
+> This wiki was written with the help of an LLM. English isn't my first language, and without it the pages would be much harder to read. Additions and requests are always welcome: if something is missing, unclear or wrong, [request a tutorial or a fix](https://github.com/NeDDy3z/Sponka/issues/new?labels=question&assignees=NeDDy3z&title=Wiki:%20).
 
 ## Need help?
 
