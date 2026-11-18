@@ -6,5 +6,6 @@
 - [[Shapes and tables]]
 - [[Selecting and erasing]]
 - [[Customization]]
+- [[All topics]]
 
 [Report a bug or request a feature](https://github.com/NeDDy3z/Sponka/blob/master/SUPPORT.md)

@@ -9,6 +9,8 @@ Sponka is a handwriting-first notebook for Android, built for pen and stylus. It
 - [[Selecting and erasing]] - selection options, lasso eraser, eyedropper, precise resize
 - [[Customization]] - Preferences, Home swipes, zoom and pan menus, updates
 
+Or see every topic on one page: [[All topics]].
+
 ## Need help?
 
 See [SUPPORT.md](https://github.com/NeDDy3z/Sponka/blob/master/SUPPORT.md) for how to report a bug, request a feature or ask a question.
