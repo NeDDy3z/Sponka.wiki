@@ -11,17 +11,20 @@ Sponka can sync your notes and settings to Filen or Nextcloud. Trash, colours, p
    - **Filen**: your Filen email and password.
    - **Nextcloud**: the server address, your user name and an app password. Create the app password in Nextcloud under Settings > Security > Devices & sessions.
 4. Pick the folder to sync into.
-5. Choose when to sync, the sync direction (both ways, Sponka to the cloud, or the cloud to Sponka), how often, and whether to sync only on Wi-Fi.
+5. Choose **When to sync**, the sync direction (both ways, Sponka to the cloud, or the cloud to Sponka), the **Sync frequency** (once a day by default, or **Never** to sync only by hand), and whether to sync only on Wi-Fi.
 
 Only the selected service is active. You can switch services later.
 
 ## Sync
 
 - Tap **Sync now** in the sidebar, or pull down on Home.
-- Syncs run in the background. The note you just closed goes first.
+- Syncs run in the background, also when you close the app. The note you just closed goes first.
+- A notification shows a running sync, and tells you when one failed.
 - The sidebar shows a progress bar and when the last sync finished. Inside a note, a thin strip shows that a sync is running.
 
 > [!TIP]
+> If Android limits Sponka's battery use, the app warns you and offers **Allow**. Background syncs may not run until you allow it.
+>
 > If a large first sync keeps getting cut off when the screen turns off, turn on **Keep screen on while syncing**, and set battery use to unrestricted in [[General]].
 
 Downloads are written safely. A crash, a cut-off download or a folder without rename support can't damage or lose a note.

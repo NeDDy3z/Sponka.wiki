@@ -4,6 +4,9 @@ Open the select tool popup:
 
 - **Only fully enclosed items**: select only items that lie fully inside the band or lasso.
 - **Snap rotation to 90 degrees**: rotation clicks to 90 degree steps. This one is in [[Input]].
+- **What to select**: pick which kinds of items the select tool takes: lines, highlighter, shapes, text boxes, images, tables, tape or audio.
+- Select and lasso are one tool.
+- While rotating, the angle shows next to the selection, and quick turns snap to 45 degrees. Lines also show their angle and snap to it.
 
 Other selection helpers:
 
@@ -13,7 +16,7 @@ Other selection helpers:
 
 ## Selection toolbar
 
-Mirror and lock sit right in the selection toolbar. **Change style** also recolours text boxes and links, not just strokes and shapes.
+Mirror and lock sit right in the selection toolbar, and in Preferences > Toolbar > **Selection toolbar** you pick which actions sit in the bar and which in the 3-dot menu. **Change style** also recolours text boxes and links, and can set dashed, neon, fill, fill opacity, glow and pen type.
 
 ## Precise resize
 
@@ -26,7 +29,16 @@ Select something, open **Size** and type the exact width and height in px or mm.
 3. Draw a loop around what you want gone. It is erased when you lift the pen.
 
 > [!NOTE]
-> **What to erase** in the same popup still decides which kinds of items the eraser takes.
+> **What to erase** in the same popup decides which kinds of items the eraser takes.
+
+In the same popup, the eraser can grow the faster you move it, and the area eraser cuts strokes into shorter pieces instead of removing them whole.
+
+## Colour drop
+
+Drag a colour from the toolbar onto the page:
+
+- into a closed area to fill it,
+- onto a highlighter stroke, a table line, a PDF markup or the selection to recolour it.
 
 ## Eyedropper
 

@@ -1,5 +1,10 @@
 Every topic in the wiki on one page.
 
+# Quick help
+
+- [[Tips and hidden features]]
+- [[FAQ]]
+
 # Settings
 
 ## [General](General)
@@ -41,6 +46,9 @@ Every topic in the wiki on one page.
 
 - [Layouts](Home-and-explorer#layouts)
 - [Sidebar](Home-and-explorer#sidebar)
+- [Templates](Home-and-explorer#templates)
+- [Hidden files](Home-and-explorer#hidden-files)
+- [Folder descriptions](Home-and-explorer#folder-descriptions)
 - [Swipes on Home](Home-and-explorer#swipes-on-home)
 - [Files](Home-and-explorer#files)
 
@@ -87,6 +95,7 @@ Every topic in the wiki on one page.
 - [Selection toolbar](Selecting-and-erasing#selection-toolbar)
 - [Precise resize](Selecting-and-erasing#precise-resize)
 - [Lasso eraser](Selecting-and-erasing#lasso-eraser)
+- [Colour drop](Selecting-and-erasing#colour-drop)
 - [Eyedropper](Selecting-and-erasing#eyedropper)
 
 ## [Text and equations](Text-and-equations)
@@ -107,6 +116,8 @@ Every topic in the wiki on one page.
 
 ## [Navigation](Navigation)
 
+- [Tabs and split screen](Navigation#tabs-and-split-screen)
+- [Page curl and page modes](Navigation#page-curl-and-page-modes)
 - [Zoom menu](Navigation#zoom-menu)
 - [Pan menu](Navigation#pan-menu)
 - [Reader mode](Navigation#reader-mode)

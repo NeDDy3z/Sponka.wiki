@@ -1,4 +1,12 @@
-Sponka is a handwriting-first notebook for Android, built for pen and stylus. It is a fork of [xnotes](https://github.com/shardulvs/xnotes-android) with 50+ features added on top, the full list is in [ADDITIONS.md](https://github.com/NeDDy3z/Sponka/blob/master/ADDITIONS.md).
+Sponka is a handwriting-first notebook for Android, built for pen and stylus. It is a fork of [xnotes](https://github.com/shardulvs/xnotes-android) with 60+ features added on top, the full list is in [ADDITIONS.md](https://github.com/NeDDy3z/Sponka/blob/master/ADDITIONS.md).
+
+## Quick help
+
+- [Supported file formats](Files-and-links#supported-formats)
+- [Set up cloud sync](Cloud-Sync#set-it-up) and [sort out conflicts](Cloud-Sync#conflicts)
+- [Handwriting to text and math (OCR)](OCR)
+- [[Tips and hidden features]]
+- [[FAQ]]
 
 This wiki covers both Sponka's additions and the parts of xnotes that are not obvious. The **Settings** pages follow the categories in Preferences, in the same order. The **In a note** pages cover what you find in the note's toolbar and menus.
 
@@ -9,7 +17,7 @@ This wiki covers both Sponka's additions and the parts of xnotes that are not ob
 - [[Input]] - touch, stylus, gestures, snapping
 - [[OCR]] - handwriting to text and math, training, custom LLM API
 - [[New notes]] - file names, page size, page colour
-- [[Home and explorer]] - layouts, sidebar, Home swipes, files
+- [[Home and explorer]] - layouts, sidebar, templates, hidden files, Home swipes
 - [[Export and import]] - PDF export, settings backup
 - [[Performance]] - cache, rendering
 - [[Toolbar]] - style, position, customising tools, shapes
@@ -18,10 +26,10 @@ This wiki covers both Sponka's additions and the parts of xnotes that are not ob
 ## In a note
 
 - [[Pen and shapes]] - shape snapping, tables, function curves, smooth curve, captions
-- [[Selecting and erasing]] - selection options, lasso eraser, eyedropper, precise resize
+- [[Selecting and erasing]] - selection options, lasso eraser, colour drop, eyedropper, precise resize
 - [[Text and equations]] - text toolbar, typed text to equation, maths keyboard
-- [[Files and links]] - supported formats, importing, the reader, document links
-- [[Navigation]] - zoom and pan menus, reader mode
+- [[Files and links]] - supported formats, importing, the file reader, document links
+- [[Navigation]] - tabs and split screen, page curl, zoom and pan menus, reader mode
 
 Or see every topic on one page: [[All topics]].
 

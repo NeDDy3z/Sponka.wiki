@@ -4,6 +4,7 @@ Preferences > Input: touch, stylus and gestures.
 
 - **Draw with finger**: when off, a finger pans and only the pen draws.
 - **Panning while zoom is locked**: single-finger pan, two-finger pan, or no pan.
+- **One-finger drag** and **Two-finger drag**: pick what each drag does: draw with the current tool, pan and zoom, select, lasso or erase.
 
 See [[Navigation]] for the zoom and pan menus in a note.
 

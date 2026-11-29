@@ -1,5 +1,12 @@
 **[[Home]]**
 
+**Quick help**
+- [File formats](Files-and-links#supported-formats)
+- [Cloud sync setup](Cloud-Sync#set-it-up)
+- [OCR](OCR)
+- [[Tips and hidden features]]
+- [[FAQ]]
+
 **Settings**
 - [[General]]
 - [[Appearance]]
