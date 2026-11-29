@@ -30,4 +30,4 @@ Long-press the pan tool to lock panning to one axis, and set its sensitivity and
 
 ## Reader mode
 
-Tap **Read-only** in the toolbar or in the note's settings panel to lock a note for reading, so you can't change anything by accident. Pens only pan, while links still open. Turn it off to edit again.
+Tap **Read-only** in the toolbar or in the note's settings panel to lock a note for reading, so you can't change anything by accident. The pen only moves the page, but links still open. Turn it off to edit again.

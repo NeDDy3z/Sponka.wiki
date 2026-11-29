@@ -18,7 +18,7 @@ Download a model first in Preferences > OCR. See [[OCR]]. With a custom LLM API,
 
 ## The math conversion is often wrong
 
-Do the short training so the model learns your handwriting, and fix wrong results, the fixes are learned too. See [Teach Sponka your handwriting](OCR#teach-sponka-your-handwriting).
+Do the short training so the model learns your handwriting. When you fix a wrong result, the model learns from that too. See [Teach Sponka your handwriting](OCR#teach-sponka-your-handwriting).
 
 ## A file won't open
 

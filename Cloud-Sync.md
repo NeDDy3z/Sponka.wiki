@@ -11,7 +11,9 @@ Sponka can sync your notes and settings to Filen or Nextcloud. Trash, colours, p
    - **Filen**: your Filen email and password.
    - **Nextcloud**: the server address, your user name and an app password. Create the app password in Nextcloud under Settings > Security > Devices & sessions.
 4. Pick the folder to sync into.
-5. Choose **When to sync**, the sync direction (both ways, Sponka to the cloud, or the cloud to Sponka), the **Sync frequency** (once a day by default, or **Never** to sync only by hand), and whether to sync only on Wi-Fi.
+5. Choose **When to sync** and the sync direction: both ways, Sponka to the cloud, or the cloud to Sponka.
+6. Set the **Sync frequency**. It is once a day by default. Pick **Never** to sync only by hand.
+7. Choose whether to sync only on Wi-Fi.
 
 Only the selected service is active. You can switch services later.
 

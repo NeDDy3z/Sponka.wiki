@@ -6,7 +6,7 @@ Open the select tool popup:
 - **Snap rotation to 90 degrees**: rotation clicks to 90 degree steps. This one is in [[Input]].
 - **What to select**: pick which kinds of items the select tool takes: lines, highlighter, shapes, text boxes, images, tables, tape or audio.
 - Select and lasso are one tool.
-- While rotating, the angle shows next to the selection, and quick turns snap to 45 degrees. Lines also show their angle and snap to it.
+- When you rotate, the angle shows next to the selection. Quick turns snap to 45 degrees. Lines also show their angle and snap to it.
 
 Other selection helpers:
 
@@ -16,7 +16,9 @@ Other selection helpers:
 
 ## Selection toolbar
 
-Mirror and lock sit right in the selection toolbar, and in Preferences > Toolbar > **Selection toolbar** you pick which actions sit in the bar and which in the 3-dot menu. **Change style** also recolours text boxes and links, and can set dashed, neon, fill, fill opacity, glow and pen type.
+Mirror and lock sit right in the selection toolbar. In Preferences > Toolbar > **Selection toolbar** you pick which actions are in the bar and which are in the 3-dot menu.
+
+**Change style** also recolours text boxes and links. It can also set dashed or neon lines, fill, fill opacity, glow and pen type.
 
 ## Precise resize
 

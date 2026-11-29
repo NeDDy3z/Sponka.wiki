@@ -8,7 +8,7 @@ Use Find at the top of Preferences to search all settings. Checkbox options are 
 
 - **Start in fullscreen**: hides the system bars when the app opens.
 - **Keep screen on while the app is open**: the screen doesn't turn off while you write or read.
-- **Run first-time setup again**: shows the setup from the start. **Quick setup** covers language and storage, **Full setup** also theme, sync, permissions, handwriting recognition and toolbar.
+- **Run first-time setup again**: shows the setup from the start. **Quick setup** only covers language and storage. **Full setup** also covers theme, sync, permissions, handwriting recognition and the toolbar.
 - **Disable back button**: Back doesn't close an open note.
 - **About**: the app version, which you need when you [report a bug](https://github.com/NeDDy3z/Sponka/blob/master/SUPPORT.md).
 

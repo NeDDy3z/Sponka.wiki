@@ -1,4 +1,4 @@
-Sponka is a handwriting-first notebook for Android, built for pen and stylus. It is a fork of [xnotes](https://github.com/shardulvs/xnotes-android) with 60+ features added on top, the full list is in [ADDITIONS.md](https://github.com/NeDDy3z/Sponka/blob/master/ADDITIONS.md).
+Sponka is a handwriting-first notebook for Android, built for pen and stylus. It is a fork of [xnotes](https://github.com/shardulvs/xnotes-android) with 60+ features added on top. The full list is in [ADDITIONS.md](https://github.com/NeDDy3z/Sponka/blob/master/ADDITIONS.md).
 
 ## Quick help
 
