@@ -6,6 +6,7 @@ Sponka is a handwriting-first notebook for Android, built for pen and stylus. It
 - [Set up cloud sync](Cloud-Sync#set-it-up) and [sort out conflicts](Cloud-Sync#conflicts)
 - [Handwriting to text and math (OCR)](OCR)
 - [[Tips and hidden features]]
+- [What xnotes drops from Sponka notes](FAQ#what-does-xnotes-drop-from-sponka-notes)
 - [[FAQ]]
 
 This wiki covers both Sponka's additions and the parts of xnotes that are not obvious. The **Settings** pages follow the categories in Preferences, in the same order. The **In a note** pages cover what you find in the note's toolbar and menus.

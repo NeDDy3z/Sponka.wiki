@@ -3,6 +3,7 @@ Every topic in the wiki on one page.
 # Quick help
 
 - [[Tips and hidden features]]
+- [What xnotes drops from Sponka notes](FAQ#what-does-xnotes-drop-from-sponka-notes)
 - [[FAQ]]
 
 # Settings

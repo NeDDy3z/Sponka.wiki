@@ -5,6 +5,7 @@
 - [Cloud sync setup](Cloud-Sync#set-it-up)
 - [OCR](OCR)
 - [[Tips and hidden features]]
+- [Opening in xnotes](FAQ#what-does-xnotes-drop-from-sponka-notes)
 - [[FAQ]]
 
 **Settings**
